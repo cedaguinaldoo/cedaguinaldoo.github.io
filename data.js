@@ -43,7 +43,7 @@ window.PORTFOLIO = {
         "Solves fragmented channel revenue tracking by unifying Booked vs. Invoiced orders across Company Owned, E-Commerce, Gen Trade, Office Account, and Sister Company divisions. Uses DAX variance measures and regional cluster splits (NCR, North, Visayas, South) to flag unbilled backlogs and accelerate month-end invoicing.",
       tools: ["Power BI", "DAX", "Power Query", "Excel"],
       liveUrl: "",
-      imageUrl: "",
+      imageUrl: "booked.png",
       previewType: "booked_vs_invoiced"
     },
     {
