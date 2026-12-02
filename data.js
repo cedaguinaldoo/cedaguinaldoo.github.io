@@ -54,6 +54,15 @@ window.PORTFOLIO = {
       liveUrl: "",
       imageUrl: "wpfDASH.png",
       previewType: "warehouse_movement"
+    },
+     {
+      title: "Warehouse Movement Status Tracker",
+      description:
+        "Eliminates daily fulfillment blind spots across warehouse preparation workflows (WPF) by tracking real-time preparation targets, 91.2% fulfillment attainment, and stock-available vs. replenishment-blocked orders, enabling operations teams to resolve stock bottlenecks before dispatch cutoffs.",
+      tools: ["Looker Studio", "Google Sheets", "Excel"],
+      liveUrl: "",
+      imageUrl: "wpfDASH.png",
+      previewType: "warehouse_movement"
     }
   ]
 };
