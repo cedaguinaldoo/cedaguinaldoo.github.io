@@ -54,6 +54,15 @@ window.PORTFOLIO = {
       liveUrl: "",
       imageUrl: "wpfDASH.png",
       previewType: "warehouse_movement"
+    },
+    {
+      title: "End-to-End Fulfillment Rate (FR) Dashboard",
+      description:
+        "Unifies commercial order tracking and warehouse execution into a single executive view across five sales channels. Uses automated Power Query pipelines and DAX fulfillment logic to compare Supply Chain vs. Warehouse FR rates, pinpoint order status bottlenecks, and monitor carryover deliveries against monthly targets.",
+      tools: ["Power BI", "DAX", "Power Query", "Excel"],
+      liveUrl: "",
+      imageUrl: "FRrate.png",
+      previewType: "warehouse_movement"
     }
   ]
 };
