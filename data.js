@@ -11,7 +11,8 @@ window.PORTFOLIO = {
     location: "Bulacan / Metro Manila, PH",
     bio: "I turn raw retail, warehouse, and sales data into clear, actionable dashboards and automated reporting workflows. Hands-on in Advanced Excel, Power Query, Google Sheets, Power BI, and Looker Studio for inventory and merchandising analytics, with foundational knowledge in SQL/MySQL.",
     email: "cedaguinaldo@gmail.com",
-    linkedin: "https://www.linkedin.com/in/cedric-santiago-a58549329"
+    linkedin: "https://www.linkedin.com/in/cedric-santiago-a58549329",
+      resume: "Resume.pdf"
   },
 
   skills: [
