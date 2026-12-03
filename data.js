@@ -9,7 +9,7 @@ window.PORTFOLIO = {
     name: "Cedric Santiago",
     role: "Data & Merchandising Analyst",
     location: "Bulacan / Metro Manila, PH",
-    photo: "profile.jpg",
+    photo: "gradpic.jpeg",
     bio: "I turn raw retail, warehouse, and sales data into clear, actionable dashboards and automated reporting workflows. Hands-on in Advanced Excel, Power Query, Google Sheets, Power BI, and Looker Studio for inventory and merchandising analytics, with foundational knowledge in SQL/MySQL.",
     email: "cedaguinaldo@gmail.com",
     linkedin: "https://www.linkedin.com/in/cedric-santiago-a58549329",
