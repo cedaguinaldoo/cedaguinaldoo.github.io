@@ -63,6 +63,10 @@
       (linkedin
         ? '<a href="' + esc(linkedin) + '" target="_blank" rel="noopener noreferrer" class="' + BTN_SECONDARY + '">' +
             icon("linkedin", "w-4 h-4 text-cyan-500") + "<span>LinkedIn</span></a>"
+                : "") +
+      (i.resume
+        ? '<a href="' + esc(i.resume) + '" target="_blank" rel="noopener noreferrer" class="' + BTN_SECONDARY + '">' +
+            icon("external-link", "w-4 h-4") + "<span>View Resume</span></a>"
         : "");
   }
 
