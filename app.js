@@ -54,6 +54,14 @@
       $("heroLocationBadge").classList.add("hidden");
     }
 
+    const photo = (i.photo || "").trim();
+    if (photo) {
+      const img = $("heroPhoto");
+      img.alt = "Photo of " + i.name;
+      img.addEventListener("load", () => $("heroPhotoWrap").classList.remove("hidden"));
+      img.src = photo;
+    }
+    
     const linkedin = normalizeUrl(i.linkedin);
     $("heroLinks").innerHTML =
       '<a href="mailto:' + esc(i.email) + '" class="' + BTN_PRIMARY + '">' +
